@@ -6,14 +6,18 @@ locally installed.
 You can find the debug symbols that match your architecture and version
 here. Install all 3 packages that match your architecture and version
 (libdfu1, libfwupd1, fwupd).
+
+1. Add ddeb repository apt repository signing key
+`# wget -qO - http://ddebs.ubuntu.com/ubuntu/dbgsym-release-key.asc | sudo apt-key add -`
+
+2. Add the ddebs repository
+`# sudo add-apt-repository http://ddebs.ubuntu.com/ubuntu`
+
+3. Check for updates
+# sudo apt update
+
+3. Install debug symbols
+`# sudo apt install fwupd-dbgsym libdfu1-dbgsym libfwupd1-dbgsym`
 http://ddebs.ubuntu.com/ubuntu/pool/main/f/fwupd/
 
-In Ubuntu 16.10 the current version is _0.7.2-0ubuntu1_.  So if you have the most common _amd64_ architecture installed these are the packages you need:
-
-http://ddebs.ubuntu.com/ubuntu/pool/main/f/fwupd/fwupd-dbgsym_0.7.2-0ubuntu1_amd64.ddeb
-
-http://ddebs.ubuntu.com/ubuntu/pool/main/f/fwupd/libdfu1-dbgsym_0.7.2-0ubuntu1_amd64.ddeb
-
-http://ddebs.ubuntu.com/ubuntu/pool/main/f/fwupd/libfwupd1-dbgsym_0.7.2-0ubuntu1_amd64.ddeb
-
-After installing those packages follow the directions at https://wiki.ubuntu.com/Backtrace#Already_running_programs to attach gdb to the fwupd process.
+4. After installing those packages follow the directions at https://wiki.ubuntu.com/Backtrace#Already_running_programs to attach gdb to the fwupd process.
