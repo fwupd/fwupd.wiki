@@ -4,9 +4,11 @@ ddebs.   To get a stack trace from attaching a local debugger you will need them
 locally installed.
 
 You can find the debug symbols that match your architecture and version
-here. Install all 3 packages that match your architecture and version
+at http://ddebs.ubuntu.com/ubuntu. 
+You must install all 3 packages that match your architecture and version
 (libdfu1, libfwupd1, fwupd).
 
+### Adding repository
 1. Add ddeb repository apt repository signing key
 
 `# wget -qO - http://ddebs.ubuntu.com/ubuntu/dbgsym-release-key.asc | sudo apt-key add -`
