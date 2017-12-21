@@ -17,7 +17,7 @@ The default compilation options are documented in `meson_options.txt` in the roo
 If you would like to override any option. you can do so when generating the build rules.
 For example to disable the *DELL* plugin you would run meson like this:
         
-`# meson --sysconfdir=/etc --localstatedir=/var -Denable-dell=false ..`
+`# meson --sysconfdir=/etc --localstatedir=/var -Dplugin_dell=false ..`
         
 ### Compile using ninja
 Compilation is executed by one command:
