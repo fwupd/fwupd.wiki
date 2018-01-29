@@ -8,12 +8,12 @@ In order to effectively debug it, it's recommended to upgrade to fwupd 0.9.6 or 
 
 ### open(/sys/firmware/efi/efivars/fwupdate-\*-\*-\*): No such file or directory
 ### ops->get_variable failed: No such file or directory
-These errors are red herrings to a problem.  They will be fixed by this [pull request](https://github.com/rhboot/fwupdate/pull/73) to fwupdate.
+These errors are red herrings to a problem.  They are fixed in fwupdate 10.
 
 ### mkostemps(/boot/efi/EFI/$EFIDIR/fw/fwupdate-XXXXX.cap) failed: No such file or directory
 This means that the `fw` directory is missing on the EFI system partition.  Create the firmware directory using a command like this:
 `# mkdir -p /boot/efi/EFI/$EFIDIR/fw/`
-This will be fixed to automatically create the directory by this [pull request](https://github.com/rhboot/fwupdate/pull/72).
+This will be fixed to automatically create the directory in fwupdate 10.
 
 ### could not find shim or fwup on ESP: No such file or directory
 This means that the fwupdate bootloader was not installed to the EFI system partition.  If your distribution package doesn't automatically do it, you will have to manually copy it to the proper location on the EFI system partition.
