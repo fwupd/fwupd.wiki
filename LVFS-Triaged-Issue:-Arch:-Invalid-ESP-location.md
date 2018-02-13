@@ -7,7 +7,7 @@
 
 ```
 ## Summary:
-The fwupdate package version 9-3 in Arch doesn't support EFI system partition locations other than /boot/efi.
+The fwupdate package version 9-3 in Arch doesn't support EFI system partition locations other than `/boot/efi`.
 
 ## Solution:
 Refer to https://bugs.archlinux.org/task/55815 for remediation information.
