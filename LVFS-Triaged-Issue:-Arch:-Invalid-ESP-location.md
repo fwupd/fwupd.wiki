@@ -2,7 +2,7 @@
 ```
 "DistroId": "arch"
 "Plugin": "uefi"
-"Error": "failed to make /boot/efi/EFI/arch/fw: No such file or directory"
+"UpdateError": "failed to make /boot/efi/EFI/arch/fw"
 "FwupdVersion": "1.0.4"
 
 ```
