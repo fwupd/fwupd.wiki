@@ -3,6 +3,7 @@
 "DistroId": "arch"
 "Plugin": "uefi"
 "Error": "open of /boot/efi/EFI/*/fw/* failed: No such file or directory"
+"FwupdVersion": "1.0.4"
 
 ```
 ## Summary:
