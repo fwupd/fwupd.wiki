@@ -1,7 +1,6 @@
 ### Tags
 ```
 "DistroId": "arch"
-"Plugin": "uefi"
 "UpdateError": "open of /boot/efi/EFI/*/fw/* failed"
 "FwupdVersion": "1.0.4"
 
