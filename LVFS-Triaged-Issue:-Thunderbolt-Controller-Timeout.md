@@ -1,7 +1,8 @@
 ### Tags
 ```
 "Plugin": "thunderbolt"
-"UpdateError": "could not detect device after update*"
+"FwupdVersion": <= "1.0.5"
+"UpdateError": "*could not find thunderbolt device*"
 
 ```
 ## Summary:
