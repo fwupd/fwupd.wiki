@@ -1,8 +1,8 @@
 # Tags
 ```
 "DistroId"= "nixos"
-"UpdateError" = "UEFI firmware update failed * failed: Read-only file system"
-FwupdVersion=1.0.5
+"UpdateError" = "UEFI firmware update*failed: Read-only file system*"
+"FwupdVersion" < "1.0.6"
 ```
 
 # Summary:
