@@ -15,3 +15,4 @@ More details can be found in these references:
 
 * https://github.com/NixOS/nixpkgs/pull/35065
 * https://github.com/NixOS/nixpkgs/issues/39386
+* https://github.com/NixOS/nixpkgs/issues/38935
