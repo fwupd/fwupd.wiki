@@ -24,15 +24,18 @@ To query supported devices and firmware installed on them:
 
 To update a device, you will need to manually download the .CAB file with an update for your device from https://fwupd.org.
 
-Note: firmware files must be saved to `/root/snap/fwupdtool/common` to be processed by the `fwupdtool` from snap.
+Note: firmware files must be saved in your home directory or to `/root/snap/fwupdtool/common` to be processed by the `fwupdtool` from snap.
 
-1. Download the CAB from LVFS.
-2. Copy the CAB file to `/root/snap/fwupdtool/common`
+a. Download the CAB from LVFS to somewhere in your home directory
+
+or:
+
+b. Copy the CAB file to `/root/snap/fwupdtool/common`
 ```
 # sudo mkdir -p /root/snap/fwupdtool/common
 # sudo cp firmware.cab /root/snap/fwupdtool/common
 ```
-3. Install the update
+1. Install the update
 ```
-# sudo fwupd.fwupdtool /root/snap/fwupdtool/common/firmware.cab
+# sudo fwupd.fwupdtool $HOME/firmware.cab
 ```
