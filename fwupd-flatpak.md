@@ -4,7 +4,6 @@ Flatpaks of the standalone fwupdtool are available [here](https://people.freedes
 
 ```
 # flatpak install fwupd.flatpak
-
 ```
 
 # Usage
