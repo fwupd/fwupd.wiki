@@ -23,5 +23,5 @@ To install the CAB you will need to copy it to the following location:
 
 Then execute the installation like this:
 ```
-# flatpak run org.freedesktop.fwupd install $HOME/.var/org.freedesktop.fwupd/$filename
+# flatpak run org.freedesktop.fwupd install $HOME/.var/app/org.freedesktop.fwupd/$filename
 ```
