@@ -18,10 +18,12 @@ To see the devices supported:
 ## Installing CAB files
 Visit https://fwupd.org and manually download an applicable CAB file.
 
-To install the CAB you will need to copy it to the following location:
-`$HOME/.var/org.freedesktop.fwupd/`
+To install the CAB you will need to copy it your `XDG_DOWNLOAD_DIR`
+```
+cp firmware.cab $XDG_DOWNLOAD_DIR
+```
 
 Then execute the installation like this:
 ```
-# flatpak run org.freedesktop.fwupd install $HOME/.var/app/org.freedesktop.fwupd/$filename
+# flatpak run org.freedesktop.fwupd install $XDG_DOWNLOAD_DIR/firmware.cab
 ```
