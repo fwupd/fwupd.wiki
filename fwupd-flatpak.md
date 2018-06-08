@@ -12,7 +12,9 @@ Fwupdtool exercises all plugins available for fwupd, but must be executed as roo
 
 ## Supported devices
 To see the devices supported:
+```
 # flatpak run org.freedesktop.fwupd get-devices
+```
 
 ## Installing CAB files
 Visit https://fwupd.org and manually download an applicable CAB file.
