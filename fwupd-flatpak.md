@@ -6,6 +6,13 @@ Flatpaks of the standalone fwupdtool are available [here](https://people.freedes
 # flatpak install fwupd.flatpak
 ```
 
+
+**Note:** some distributions, such as Red Hat Enterprise Linux 7.x (and clones) may require manual addition of Gnome flatpak repositories before you can install the fwupd flatpak. The following should suffice in such cases:
+
+```
+# flatpak remote-add --from gnome https://sdk.gnome.org/gnome.flatpakrepo
+```
+
 # Usage
 Fwupdtool exercises all plugins available for fwupd, but must be executed as root.  It doesn't support network access so CAB files must be downloaded in advance.
 
