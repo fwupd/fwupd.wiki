@@ -10,4 +10,4 @@ The EFI system partition is mounted read only, or due to a filesystem error appe
 
 ## Solution:
 This is not an expected failure since the UEFI plugin will reject read only EFI system partitions.
-Please file an issue at https://github.com/hughsie/fwupd/issues to further investigate this failure.
+Please re-open the issue at https://github.com/hughsie/fwupd/issues/597 to further investigate this failure.
