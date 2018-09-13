@@ -1,41 +1,25 @@
 # Summary
-fwupd snaps are currently published to the the edge channel of the global snap store.
+Fully featured _classic_ fwupd snaps are published to the snap store for x86 architectures.
 
-These snaps are limited in functionality.
-1. They are only built with `fwupdtool`, a tool that can be used to flash using all supported fwupd plugins.
-2. The contained `fwupdtool` can only be run as root.
-3. Updates need to be performed offline.  They can't automatically be pulled from LVFS.
+* Tip of tree (master) builds are published to the edge channel
+* Right after release, stable builds will be published to the candidate channel
+* 1 week after release, candidate channel builds will be promoted to the stable channel
 
 # Usage
 ## Installation
+It's recommended that you remove any previously packaged fwupd (such as deb or rpm) before installing the snap.
 
-Snaps that track fwupd master are published to the edge channel.
 To install:
 ```
-# snap install fwupd --edge --devmode
+# snap install fwupd --classic
 ```
-## Querying devices
+To use an alternative channel use the `--edge` or `--candidate` argument.
 
-To query supported devices and firmware installed on them:
+## Usage
+
+After installation, `fwupdmgr` will work identically as the non-snapped version with the exception that the command line tool will now be prefixed with `fwupd.`.
+
+For example to get devices you would run:
 ```
-# sudo fwupd.fwupdtool get-devices
-```
-## Updating devices
-
-To update a device, you will need to manually download the .CAB file with an update for your device from https://fwupd.org.
-
-Note: firmware files must be saved in your home directory or to `/root/snap/fwupdtool/common` to be processed by the `fwupdtool` from snap.
-
-a. Download the CAB from LVFS to somewhere in your home directory
-
-or:
-
-b. Copy the CAB file to `/root/snap/fwupdtool/common`
-```
-# sudo mkdir -p /root/snap/fwupdtool/common
-# sudo cp firmware.cab /root/snap/fwupdtool/common
-```
-1. Install the update
-```
-# sudo fwupd.fwupdtool $HOME/firmware.cab
+# fwupd.fwupdmgr get-devices
 ```
