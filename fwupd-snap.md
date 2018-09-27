@@ -1,5 +1,5 @@
 # Summary
-Fully featured _classic_ fwupd snaps are published to the snap store for x86 architectures.
+Fully featured _classic_ fwupd snaps are published to the [snap store](https://snapcraft.io/fwupd) for x86 architectures.
 
 * Tip of tree (master) builds are published to the edge channel
 * Right after release, stable builds will be published to the candidate channel
