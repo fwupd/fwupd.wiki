@@ -22,7 +22,9 @@ $ fwupdmgr get-devices
   Created:              2018-09-27
 ```
 
-To update to the latest firmware version, run `fwupdmgr get-updates`. The command line will give you instructions to start your controller in "Update mode". You need to turn the controller off (usually press Start for a few seconds), then press `L + R + Start` for a few seconds until the red led on top of the controller starts blinking. 
+To update to the latest firmware version, run `fwupdmgr get-updates`. This will tell you about new firmware versions which you can install by running `fwupdmgr update`.
+
+The command line will give you instructions to start your controller in "Update mode". You need to turn the controller off (usually press Start for a few seconds), then press `L + R + Start` for a few seconds until the red led on top of the controller starts blinking. 
 
 `fwupdmgr` begins a countdown when it prompts you to restart your controller in update mode, and then it'll stop. So you need to plug your controller in update mode before the delay is over. It used to be 20 seconds, but [was recently bumped to 40 seconds](https://github.com/hughsie/fwupd/commit/559c52ff71216ff177646e860b3024f464f5fc92). So it depends on which version of fwupdmgr you're running, but try to take less than 20 seconds to be sure.
 
