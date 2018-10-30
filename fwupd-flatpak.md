@@ -1,16 +1,16 @@
-Flatpaks of the standalone fwupdtool are available [here](https://people.freedesktop.org/~hughsient/temp/fwupd.flatpak).
+Flatpaks of the standalone fwupdtool are available on Flathub.
+
+# Pre-requisites
+Make sure that the Flathub repository has been enabled.
+
+```
+$ flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+```
 
 # Installation
 
 ```
-# flatpak install fwupd.flatpak
-```
-
-
-**Note:** some distributions, such as Red Hat Enterprise Linux 7.x (and clones) may require manual addition of Gnome flatpak repositories before you can install the fwupd flatpak. The following should suffice in such cases:
-
-```
-# flatpak remote-add --from gnome https://sdk.gnome.org/gnome.flatpakrepo
+# flatpak install flathub org.freedesktop.fwupd
 ```
 
 # Usage
