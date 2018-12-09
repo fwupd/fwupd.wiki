@@ -16,4 +16,4 @@ This means that the `fw` directory is missing on the EFI system partition.  Crea
 This will be fixed to automatically create the directory in fwupdate 10.
 
 ### could not find shim or fwup on ESP: No such file or directory
-This means that the fwupdate bootloader was not installed to the EFI system partition.  If your distribution package doesn't automatically do it, you will have to manually copy it to the proper location on the EFI system partition.
+This means that the fwupdate bootloader was not installed to the EFI system partition. If your distribution package doesn't automatically do it, you will have to manually copy it to the proper location on the EFI system partition. See also [Missing-ESP-binaries](https://github.com/hughsie/fwupd/wiki/LVFS-Triaged-Issue:-Missing-ESP-binaries).
