@@ -3,17 +3,10 @@
 fwupd uses the [Meson build system](http://mesonbuild.com/) for compilation.
 All building is done in a temporary directory, and autotools is not required.
 
-
 ### Generate the build script
 Any missing dependencies will be mentioned while running `meson`.
 
-#### Meson 0.43.0 and less
-By default meson < 0.44.0 places `/etc` and `/var` under the prefix, which works incorrectly with fwupd.
-You will need to build setting *sysconfdir* and *localstatedir* manually.
-
-`# meson build --sysconfdir=/etc --localstatedir=/var`
-
-#### Meson 0.44.0 and later
+#### project requires >=0.47.0 of meson
 No additional options are needed.
 
  `# meson build`
