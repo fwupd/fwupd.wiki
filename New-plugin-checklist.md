@@ -1,0 +1,12 @@
+All newly submitted plugins should have the following checklist reviewed.
+
+# Checklist 
+
+- [ ] Fill out `README.md` with update protocol
+- [ ] Fill out `README.md` with any custom quirks and flags
+- [ ] CI run for at least one target
+- [ ] Document targets CI isn't currently run and the reasons (i.e. minimum versions needed or distribution limitations etc).
+
+# Using the checklist
+
+Copy and paste the above checklist into a pull request and check the boxes to indicate that the items are completed.
