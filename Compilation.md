@@ -27,5 +27,24 @@ Compilation is executed by one command:
         
 `# sudo ninja -C build install`
 
+### Refresh linker cache
+
+` # sudo ldconfig`
+
+### Configure dbus to let daemon start
+
+By default everything is placed into `/usr/local` and most systems won't know how to manage dbus services from `/usr/local`.
+
+Create `/etc/dbus-1/system-local.conf` with following contents:
+```
+<busconfig>
+    <includedir>/usr/local/etc/dbus-1/system.d</includedir>
+</busconfig
+```
+Reload dbus daemon
+```
+# systemctl reload dbus.service
+```
+
 ## Distribution packages
 Scripts for generating distribution packages are available in the [contrib](https://github.com/hughsie/fwupd/tree/master/contrib) for popular distributions.
