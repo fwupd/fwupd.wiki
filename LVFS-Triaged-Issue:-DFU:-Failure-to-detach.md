@@ -2,7 +2,7 @@
 ```
 "Plugin" = "dfu"
 "UpdateError" = "failed to update_detach using dfu: cannot get device state*"
-"FwupdVersion" < "1.1.2"
+"FwupdVersion" > "1.1.2"
 "FwupdVersion" < "1.2.4"
 ```
 
