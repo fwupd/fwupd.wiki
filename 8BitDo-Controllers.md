@@ -32,6 +32,15 @@ The command line will give you instructions to start your controller in "Update 
 
 You can either do this via the command line with fwupdmgr or if its available in your system, use the GNOME Software application too.
 
+The SN30 Pro enumerates as the following USB VID/PID values:
+
+| Mode Number | Power On Combination | Mode | VID:PID    | Notes | USB Info |
+| -   | -------------------- | ----------- | ----------- | ----- | -------- |
+| N/A | `L` + `R` + `START`  | Boot loader | `2DC8:5750` | Used to update firmware. | **Manufacturer**: 8BitdoJoy <br> **Product**: 8Bitdo <br> **Serial Number**: BootMod  |
+| 1 | `B` + `START`        | D-Input | `2DC8:6001` | Also known as "Android" mode.  | **Manufacturer**: 8Bitdo SN30 Pro <br> **Product**: 8Bitdo SN30 Pro  |
+| 2 | `X` + `START`        | Windows | `045E:028E` | Boot controller in Windows (Xbox) mode.  Device will use `xpad` driver and emulate an Xbox 360 controller. | **Manufacturer**: 8Bitdo SF30 Pro <br> **Product**: Controller <br> **Serial Number**: 157F8F8 |
+| 3 | `A` + `START`        | Mac     | `054C:05C4` | Also known as "Mac OS" mode. | **Manufacturer**: Sony Computer Entertainment <br> **Product**: Wireless Controller  |
+| 4 | `Y` + `START`        | WiiMote | `057E:2009` | Boot controller in mode compatible with Nintendo Wii and Switch. | **Manufacturer**: Nintendo Co., Ltd. <br> **Product**: Pro Controller <br> **SerialNumber**: 000000000001  |
 
 # SNES30/NES30 Controller notes
 
