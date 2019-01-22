@@ -2,6 +2,8 @@
 
 Your 8BitDo controller can be detected in different modes (Windows, MacOS, Android, Switch, etc) with different key combinations. Check its manual on [the support site](http://support.8bitdo.com/) to learn how yours work. 
 
+If you have issues with the directions, begin by consulting the [existing 8bitdo issues][8bitdo-issues].
+
 # SN30 Pro/SF30 Pro controller
 
 You need to connect your controller via USB cable (not just Bluetooth). In my case, the controller was detected correctly in Android mode (turn it on with B + Start):
@@ -316,3 +318,4 @@ If this occurs, completely power off the device and repeat the process of enteri
 [GD32F103C8T6]: https://web.archive.org/web/20190122185721/http://www.gigadevice.com/products/microcontrollers/gd32/arm-cortex-m3/mainstream-line/gd32f103-series/gd32f103c8t6/
 [gd32-imgur]: https://web.archive.org/web/20190122191410/https://imgur.com/a/NqXGM
 [retro-receiver]: https://web.archive.org/web/20190122191418/http://www.8bitdo.com/retro-receiver-nes/
+[8bitdo-issues]: https://github.com/hughsie/fwupd/issues?utf8=%E2%9C%93&q=is%3Aissue+8bitdo
