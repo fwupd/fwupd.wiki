@@ -17,7 +17,10 @@ If you would like to override any option. you can do so when generating the buil
 For example to disable the *DELL* plugin on meson 0.44.0+ you would run meson like this:
         
 `# meson build -Dplugin_dell=false`
-        
+
+#### Linker options
+It is known that using `-Wl,-Bsymbolic-functions` will cause runtime failures.  Be sure to remove this from your `LDFLAGS` before compiling.  See https://github.com/hughsie/fwupd/issues/1077 for an example.
+
 ### Compile using ninja
 Compilation is executed by one command:
         
