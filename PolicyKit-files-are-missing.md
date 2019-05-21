@@ -13,12 +13,21 @@ $PREFIX/share/polkit-1/rules.d/org.freedesktop.fwupd.rules
 This happens notably from two situations:
 ## Hand install
 A "hand" install that the files were not manually copied over.
-* By default fwupd will install into the `PREFIX` `/usr/local`.
-* PolicyKit by default doesn't look in the `$PREFIX` `/usr/local` for policies.
+* By default fwupd will install into the `/usr/local`.
+* PolicyKit by default doesn't look in the `/usr/local` for policies.
 
-## Snap/Deb interactions
-When both the snap and deb are installed if the deb is removed, it will remove these files that are shared with the snap.
+## Packaged
+When both the snap and another packaged source (such as Debian/Ubuntu `.deb`) are installed if the other packaged source is removed, it will remove files that are shared with the snap.
 
 # Resolution
-* If using a package such as the snap, reinstall the package.
-* If using a hand install, manually copy the files to your correct `$PREFIX` that PolicyKit looks for.
+## Hand install
+Manually copy the files to your correct `$PREFIX` that PolicyKit looks for on your system.
+On most systems this will be `/usr`
+
+```
+cp /usr/local/share/polkit-1/actions/org.freedesktop.fwupd.policy /usr/share/polkit-1/actions/org.freedesktop.fwupd.policy
+cp /usr/local/share/polkit-1/rules.d/org.freedesktop.fwupd.rules /usr/share/polkit-1/rules.d/org.freedesktop.fwupd.rules
+```
+
+## Packaged
+* Reinstall the package you want to use.
