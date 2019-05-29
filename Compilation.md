@@ -42,7 +42,7 @@ Create `/etc/dbus-1/system-local.conf` with following contents:
 ```
 <busconfig>
     <includedir>/usr/local/etc/dbus-1/system.d</includedir>
-</busconfig
+</busconfig>
 ```
 Reload dbus daemon
 ```
