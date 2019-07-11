@@ -4,7 +4,13 @@ fwupd uses the [Meson build system](http://mesonbuild.com/) for compilation.
 All building is done in a temporary directory, and autotools is not required.
 
 ### Generate the build script
-Any missing dependencies will be mentioned while running `meson`.
+Any missing dependencies will be mentioned while running 
+
+`# meson`.
+
+On Debian and Ubuntu distributions you may find that a majority of the dependencies can be resolved by using the command 
+
+`# apt build-dep fwupd`
 
 #### project requires >=0.47.0 of meson
 No additional options are needed.
