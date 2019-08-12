@@ -31,3 +31,8 @@ cp /usr/local/share/polkit-1/rules.d/org.freedesktop.fwupd.rules /usr/share/polk
 
 ## Packaged
 * Reinstall the package you want to use.
+
+```bash
+sudo snap remove fwupd
+sudo snap install fwupd --classic
+```
