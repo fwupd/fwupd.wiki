@@ -10,4 +10,4 @@ or the number of EFI variables in efivarfs exceeded the limit.
 
 ## Solution:
 Either delete un-needed files from the ESP or recreate it on a bigger partition,
-And remove Unncessery variables (such as dump-*) from efivarfs.
+and remove Unncessery variables (such as dump-*) from efivarfs.
