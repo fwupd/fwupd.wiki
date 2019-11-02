@@ -8,3 +8,7 @@ Thus, by default the operation fails with the following error:
 If a FW update is still desired considering this, you can enforce the update by explicitly providing the `--force` argument to the command line. So if you were updating the Thunderbolt controller with the `# fwupdmgr update` command you would instead run: `# fwupdmgr update --force`
 
 Please note: this flag overrides the validation not only for the case described above but also for all cases where the validation failed. Those other cases are much less safe to override, so make sure you don't have other errors besides the one you decided to override.
+
+# Are you updating `ThinkPad X1 Carbon Gen6 Thunderbolt Controller`?
+Before update, set the Thunderbolt BIOS Assist Mode to "Disable" in BIOS setup under Config > Thunderbolt 3.
+*DO NOT FORCE UPDATE Thunderbolt Controller. This may damage the firmware.*
