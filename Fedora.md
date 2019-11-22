@@ -59,6 +59,7 @@
     ```
 4. build and install `fwupd` using `meson`
     ```sh
+    cd fwupd
     mkdir fwupd_build
     meson fwupd fwupd_build
     ```
