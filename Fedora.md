@@ -55,7 +55,7 @@
     ```
 3. clone `fwupd`
     ```sh
-    git clone https://github.com/fwupd/fwupd.git
+    git clone https://github.com/fwupd/fwupd.git fwupd
     ```
 4. build and install `fwupd` using `meson`
     ```sh
