@@ -4,6 +4,7 @@ All newly submitted plugins should have the following checklist reviewed.
 
 - [ ] Fill out `README.md` with update protocol
 - [ ] Fill out `README.md` with any custom quirks and flags
+- [ ] Fill out `README.md` with the vendor ID security value
 - [ ] CI run for at least one target
 - [ ] Document targets CI isn't currently run and the reasons (i.e. minimum versions needed or distribution limitations etc).
 
