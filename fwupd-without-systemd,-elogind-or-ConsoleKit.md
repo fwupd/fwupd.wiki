@@ -1,4 +1,4 @@
-Yes! You, too can build a sleek or minimal system(workstation, HTPC, server, NAS, ???) without the need for all of the functionality and complexity that ``systemd`` / ``elogind`` or ``ConsoleKit`` introduce _and_ get your firmware updated.
+Yes! You, too, can build a sleek or minimal system(workstation, HTPC, server, NAS, ???) without the need for all of the functionality and complexity that ``systemd`` / ``elogind`` or ``ConsoleKit`` introduce _and_ get your firmware updated.
 
 
 ***
