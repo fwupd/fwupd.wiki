@@ -44,6 +44,8 @@ build()
                 ninja -C build
 
                 DESTDIR=$PKG ninja -C build install
+
+                rm $PKG/usr/share/locale -rf
 }
 ```
 
@@ -88,8 +90,6 @@ build()
                 ninja -C build
 
                 DESTDIR=$PKG ninja -C build install
-
-                ldconfig
 }
 ```
 
