@@ -72,7 +72,6 @@ build()
         cd $name-$version
 
                 meson build \
-
                 -Dlibexecdir=/usr/lib/ \
                 -Dprefix=/usr/ \
                 -Ddocs=false \
