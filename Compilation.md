@@ -4,7 +4,7 @@ fwupd uses the [Meson build system](http://mesonbuild.com/) for compilation.
 All building is done in a temporary directory, and autotools is not required.
 
 ### Generate the build script
-Any missing dependencies will be mentioned while running 
+Any missing build time dependencies will be mentioned while running:
 
 `# meson`.
 
@@ -54,6 +54,11 @@ Reload dbus daemon
 ```
 # systemctl reload dbus.service
 ```
+
+## Runtime dependencies
+Some plugins have additional runtime dependencies.  Notable:
+* UEFI plugin requires `udisks2` for some disk configurations
+* Modem manager plugin requires `modemmanager` to be useful
 
 ## Distribution packages
 Scripts for generating distribution packages are available in the [contrib](https://github.com/hughsie/fwupd/tree/master/contrib) for popular distributions.
