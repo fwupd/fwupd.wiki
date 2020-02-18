@@ -2,7 +2,7 @@
 * Fedora 31 (bare metal)
 
 #### Build from source
-Based on `https://lvfs.readthedocs.io/en/latest/custom-plugin.html#building-fwupd`
+Based on [these instructions](https://lvfs.readthedocs.io/en/latest/custom-plugin.html#building-fwupd)
 
 ```cd ~
 sudo dnf -y builddep fwupd
