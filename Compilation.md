@@ -3,6 +3,14 @@
 fwupd uses the [Meson build system](http://mesonbuild.com/) for compilation.
 All building is done in a temporary directory, and autotools is not required.
 
+### Install build dependencies
+Build dependencies are documented in `./contrib/ci/dependencies.xml`.  A helper script to list them for distros is available in `./contrib/ci/generate_dependencies.py`.  You can pass that into various package managers for installation then.
+
+Fox example you can install dependencies using something like this:
+```
+./contrib/ci/generate_dependencies.py -o ubuntu | sudo xargs apt install -y
+```
+
 ### Generate the build script
 Any missing build time dependencies will be mentioned while running:
 
