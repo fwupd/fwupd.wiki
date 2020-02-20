@@ -20,8 +20,7 @@ On Debian and Ubuntu distributions you may find that a majority of the dependenc
 
 `# apt build-dep fwupd`
 
-#### project requires >=0.47.0 of meson
-No additional options are needed.
+#### Create meson build script
 
  `# meson build`
 
