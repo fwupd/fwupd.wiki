@@ -6,7 +6,7 @@ Yes! You, too, can build a sleek or minimal system(workstation, HTPC, server, NA
 
 ## Preparation
 
-In order for ``fwupd`` to work, it must find an ``/etc/os-release`` file. Most distributions contain this file after install. If yours, like mine, does not, then simply create it and populate it with the following fields:
+In order for ``fwupd`` to work, it must find an ``/etc/os-release`` file. Most distributions contain this file after install. If yours, like mine, does not --- then simply create it and populate it with the following fields:
 
 ```
 $ cat /etc/os-release 
