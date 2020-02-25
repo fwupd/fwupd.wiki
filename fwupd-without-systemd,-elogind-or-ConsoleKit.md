@@ -4,6 +4,31 @@ Yes! You, too, can build a sleek or minimal system(workstation, HTPC, server, NA
 ***
 
 
+## Preparation
+
+In order for ``fwupd`` to work, it must find an ``/etc/os-release`` file. Most distributions contain this file after install. If yours, like mine, does not, then simply create it and populate it with the following fields:
+
+```
+$ cat /etc/os-release 
+NAME=CRUX
+VERSION="3.5"
+ID=CRUX
+VERSION_ID=3.5
+VERSION_CODENAME=""
+PLATFORM_ID="platform:C3.5"
+PRETTY_NAME="CRUX Linux v3.5"
+ANSI_COLOR=""
+LOGO=
+CPE_NAME="cpe:/o:crux:crux:3.5"
+HOME_URL="https://crux.nu"
+DOCUMENTATION_URL="https://crux.nu/Main/Documentation"
+SUPPORT_URL="https://crux.nu/Main/Community"
+BUG_REPORT_URL="https://crux.nu/Main/Bugs"
+```
+
+***
+
+
 ## Compilation
 
 The following is a somewhat customized pkgbuild Bash script for the K.I.S.S. source-based distro known as CRUX(https://crux.nu/) which uses the Linux kernel. It should be a suitable starting point for just about any other distro or for just using at the CLI.
