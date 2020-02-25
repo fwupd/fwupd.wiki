@@ -120,7 +120,7 @@ build()
 * 
 
 
-#### _more to come! Stay tuned ..._
+#### _More to come ... stay tuned!_
 
 
 
