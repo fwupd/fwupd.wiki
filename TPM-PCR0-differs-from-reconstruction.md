@@ -12,6 +12,7 @@ In order to conclude what type of failure this is, fwupd has the ability to demo
 
 Please file a bug report to https://github.com/fwupd/fwupd and include the output of this tool when run as root:
 
+### Packaged install
 Fwupd 1.3.8
 ```
 # /usr/libexec/fwupd/fwupdtpmevlog
@@ -20,4 +21,9 @@ Fwupd 1.3.8
 Fwupd 1.3.9 or later
 ```
 # /usr/bin/fwupdtpmevlog
+```
+
+### Snap install
+```
+# fwupd.fwupdtpmevlog
 ```
