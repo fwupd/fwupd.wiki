@@ -117,10 +117,9 @@ build()
 }
 ```
 
-* 
 
 
-#### _More to come ... stay tuned!_
+#### _Feel free to message me for other build scripts, etc._
 
 
 
