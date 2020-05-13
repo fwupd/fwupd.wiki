@@ -13,9 +13,9 @@ $ fwupdmgr security
 Runtime measures can be directly adjusted by a system administrator.
 
 ### Linux Kernel Taint: Tainted
-The Linux kernel has been tainted.  This means that the kernel has untrusted kernel code loaded which may affect the security of the system.  This means that all other measure can not be trusted.
+The Linux kernel has been tainted.  This means that the kernel has untrusted kernel code loaded which may affect the security of the system.  All other security measure can not be trusted.
 
-To fix this issue, don't load untrusted kernel modules.
+To fix this issue, reboot your system and avoid loading untrusted kernel modules.
 
 ### Linux Kernel Lockdown: Not supported
 The running Linux kernel doesn't support kernel lockdown.  The Lockdown feature in Linux is mainly intended to prevent root account from tampering with kernel code, thus drawing a line between userland processes and the code.
