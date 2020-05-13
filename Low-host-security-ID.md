@@ -1,0 +1,39 @@
+# Introduction
+The Host Security ID specification calls out specific firmware, platform and runtime configuration options be properly configured to attest to appropriate security.
+
+If items are not being met on your platform, various mitigations you can do to improve your host security ID are available in this document.
+
+To determine your host security ID and specific problems, update to fwupd 1.5.0 or later and run:
+
+```
+$ fwupdmgr security
+```
+
+## Runtime
+Runtime measures can be directly adjusted by a system administrator.
+
+### Linux Kernel Taint: Tainted
+The Linux kernel has been tainted.  This means that the kernel has untrusted kernel code loaded which may affect the security of the system.  This means that all other measure can not be trusted.
+
+To fix this issue, don't load untrusted kernel modules.
+
+### Linux Kernel Lockdown: Not supported
+The running Linux kernel doesn't support kernel lockdown.  The Lockdown feature in Linux is mainly intended to prevent root account from tampering with kernel code, thus drawing a line between userland processes and the code.
+
+To fix this issue, update to kernel 5.4 or later.
+
+### Linux Kernel Lockdown: Not locked down
+The running Linux kernel supports lockdown but it is disabled.  To modify lockdown either modify the sysfs attribute `/sys/kernel/security/lockdown` or set it on the kernel command line.
+
+### Linux Swap: Not encrypted
+The swap partition is used to store data on the disk when the system is under memory pressure.  If the swap partition is not encrypted it may contain sensitive data that can be accessed by an adversary.
+
+To fix this issue either:
+1. Remove the swap partition
+2. Choose an encrypted swap partition
+3. Create and use an encrypted swap file instead.
+
+### fwupd plugins: Tainted
+The fwupd daemon on the system is running untrusted code.  The calculation for Host Security ID can't be trusted.
+
+To solve this issue remove untrusted code from the fwupd plugin load directory.
