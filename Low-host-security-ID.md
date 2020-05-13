@@ -39,6 +39,6 @@ The fwupd daemon on the system is running untrusted code.  The calculation for H
 To solve this issue remove untrusted code from the fwupd plugin load directory.
 
 ### fwupd plugins: Plugins disabled
-The fwupd daemon has been launched with a plugin whitelist and the results can't be trusted.
+The fwupd daemon has been launched with a plugin whitelist or the plugin blacklist has been modified and the results can't be trusted.
 
-To solve this issue launch the daemon without a plugin whitelist.
+To solve this issue launch the daemon without a plugin whitelist and restore the `BlacklistPlugins` key in `daemon.conf` to the original value.
