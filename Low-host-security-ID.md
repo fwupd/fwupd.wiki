@@ -37,3 +37,8 @@ To fix this issue either:
 The fwupd daemon on the system is running untrusted code.  The calculation for Host Security ID can't be trusted.
 
 To solve this issue remove untrusted code from the fwupd plugin load directory.
+
+### fwupd plugins: Plugins disabled
+The fwupd daemon has been launched with a plugin whitelist and the results can't be trusted.
+
+To solve this issue launch the daemon without a plugin whitelist.
