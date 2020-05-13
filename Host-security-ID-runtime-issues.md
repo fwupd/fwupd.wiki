@@ -1,7 +1,7 @@
 # Introduction
 The Host Security ID specification calls out specific firmware, platform and runtime configuration options be properly configured to attest to appropriate security.
 
-If items are not being met on your platform, various mitigations you can do to improve your host security ID are available in this document.
+If runtime items are not being met on your platform, security level checks should not be trusted.
 
 To determine your host security ID and specific problems, update to fwupd 1.5.0 or later and run:
 
@@ -10,7 +10,8 @@ $ fwupdmgr security
 ```
 
 ## Runtime
-Runtime measures can be directly adjusted by a system administrator.
+When your host security ID has a **!** at the end, this means that runtime checks have failed.
+All runtime measures can be directly adjusted by a system administrator.
 
 ### Linux Kernel Taint: Tainted
 The Linux kernel has been tainted.  This means that the kernel has untrusted kernel code loaded which may affect the security of the system.  All other security measure can not be trusted.
