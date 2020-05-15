@@ -34,6 +34,8 @@ To fix this issue either:
 2. Choose an encrypted swap partition
 3. Create and use an encrypted swap file instead.
 
+Some information on how to convert an unencrypted swap partition is available here: https://blogs.gnome.org/hughsie/2020/05/14/converting-to-encrypted-swap/
+
 ### fwupd plugins: Tainted
 The fwupd daemon on the system is running untrusted code.  The calculation for Host Security ID can't be trusted.
 
