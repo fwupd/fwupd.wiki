@@ -1,7 +1,7 @@
 ### Tags
 ```
 "Plugin": "dell_dock"
-"FwupdVersion": = "1.4.0"
+"CompileVersion(org.freedesktop.fwupd)": = "1.4.*"
 "UpdateError": "failed to wait for detach replug: device * did not come back"
 
 ```
