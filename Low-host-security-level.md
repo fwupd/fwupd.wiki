@@ -10,8 +10,11 @@ $ fwupdmgr security
 ## Low security level
 A safe baseline for security should be **HSI:1**.  If your system isn't at least meeting this criteria, you should adjust firmware setup options, contact your manufacturer or replace the hardware.
 
-### SPI: Kernel support not present
-The platform SPI chip contains firmware used for initialization and some runtime services.  In order to inspect the security configuration of the chip a kernel module is needed that is not present on your system.  To fix this, upgrade to kernel 5.9 or later.
+### SPI BIOS region: Unlocked
+The area of the flash chip containing the BIOS is not locked.  This means that an appropriately privileged adversary could write to it from within the OS.
+
+### SPI lock: Disabled
+The SPI chip is not locked, meaning that it can be written to by the OS.
 
 ### TPM: Not found
 Your system does not contain a trusted platform module.  You should replace your hardware.
