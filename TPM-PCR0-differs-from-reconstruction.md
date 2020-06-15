@@ -6,6 +6,15 @@ Starting with fwupd 1.3.8, the daemon will attempt to reconstruct the TPM PCR0 v
 3. A hardware failure
 4. Presence of malware on the system
 
+## Known bugs
+A [known bug](https://github.com/fwupd/fwupd/pull/2183) was found with the TPM reconstruction.
+This bug is fixed in:
+* 1.5.x and later series in `1.5.0`
+* 1.4.x series in `1.4.5`
+* 1.4.x series in `1.3.11`
+
+If you are having problems and are running an earlier version than this, **please update to a newer version before reporting an issue.**
+
 ## Analysis
 
 In order to conclude what type of failure this is, fwupd has the ability to demonstrate the construction of PCR0 using TPM event log in a tool called `fwupdtpmevelog`.
@@ -13,17 +22,14 @@ In order to conclude what type of failure this is, fwupd has the ability to demo
 Please file a bug report to https://github.com/fwupd/fwupd and include the output of this tool when run as root:
 
 ### Packaged install
-Fwupd 1.3.8
-```
-# /usr/libexec/fwupd/fwupdtpmevlog
-```
-
-Fwupd 1.3.9 or later
+Fwupd 1.3.x: Please be sure you are running fwupd 1.3.11 or later.
+Fwupd 1.4.x: Please be sure you are running fwupd 1.4.5 or later.
 ```
 # /usr/bin/fwupdtpmevlog
 ```
 
 ### Snap install
+Please ensure you have a snap from fwupd 1.5.0 or later.
 ```
 # fwupd.fwupdtpmevlog
 ```
