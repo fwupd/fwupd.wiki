@@ -53,6 +53,6 @@ As an example:
 │                          dff8f310-d5db-11e8-9f8b-f2801f1b9fd1
 ```
 
-In this case **STORAGE-DELL-108788** was used to build the GUID **f5396862-8816-5437-823e-d7899a32e667**
-Placing this GUID in the XML file to match that string.
+In this case **STORAGE-DELL-108788** was used to build the GUID **f5396862-8816-5437-823e-d7899a32e667**.
+If you are using this for metadata, placing this GUID in the XML file will allow matching the string **STORAGE-DELL-108788**
 
