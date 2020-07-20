@@ -11,7 +11,7 @@ A [known bug](https://github.com/fwupd/fwupd/pull/2183) was found with the TPM r
 This bug is fixed in:
 * 1.5.x and later series in `1.5.0`
 * 1.4.x series in `1.4.5`
-* 1.4.x series in `1.3.11`
+* 1.3.x series in `1.3.11`
 
 If you are having problems and are running an earlier version than this, **please update to a newer version before reporting an issue.**
 
