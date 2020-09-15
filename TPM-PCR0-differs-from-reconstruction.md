@@ -7,8 +7,8 @@ Starting with fwupd 1.3.8, the daemon will attempt to reconstruct the TPM PCR0 v
 4. Presence of malware on the system
 
 ## Known bugs
-Several known bugs [#1](https://github.com/fwupd/fwupd/pull/2183), [#2](https://github.com/fwupd/fwupd/pull/2394) was found with the TPM reconstruction.
-This bug is fixed in:
+Several known bugs [#1](https://github.com/fwupd/fwupd/pull/2183), [#2](https://github.com/fwupd/fwupd/pull/2394) were found with the TPM reconstruction.
+These bugs are fixed in:
 * 1.5.x and later series in `1.5.0`
 * 1.4.x series in `1.4.7`
 * 1.3.x series in `1.3.12`
