@@ -5,7 +5,7 @@
 
 ```
 ## Summary:
-There is a blocked executable in the ESP, which needs to be updated.
+There is a blocked executable in the ESP, which needs to be updated before the dbx update can be deployed.
 
 ## Solution:
-This is not an expected failure. Newer fwupd versions will not consider this a report-worthy failure.
+This is an expected failure. Newer fwupd versions do not consider this a failure worthy of uploading a report for.
