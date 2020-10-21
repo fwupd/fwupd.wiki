@@ -8,8 +8,12 @@ Fully featured _classic_ fwupd snaps are published to the [snap store](https://s
 # Usage
 ## Installation
 It's recommended that you remove any previously packaged fwupd (such as deb or rpm) before installing the snap.
+For example to remove on Ubuntu:
+```
+# sudo apt purge fwupd
+```
 
-To install:
+To install the snap:
 ```
 # snap install fwupd --classic
 ```
