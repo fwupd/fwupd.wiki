@@ -1,7 +1,9 @@
 # Background
 
-At startup fwupd checks to see if the `efivarfs` filesystem has been loaded by the kernel. Several plugins need to read and write to EFI variables, and if this action is not available they fail to start up and a message is shown with a link to this page.
+At startup fwupd checks to see if the ESP partition can be found using UDisks. The UEFI plugin requires write access to the ESP (although the ESP doesn't have to be mounted at startup) and the ESP is not available it will fail to start up and a message is shown with a link to this page.
 
-The `Required efivarfs filesystem was not found` will show if you are running on a system either with no kernel support for `efivarfs` included, or when userspace has not mounted it into the required directory of `/sys/firmware/efi/efivars/`
+The `WARNING: UEFI ESP partition not detected or configured` will show if there was no ESP configured.
 
-Missing efivarfs normally indicates that the user is running a kernel with incorrect Kconfig settings, or is using an alternate boot manager that does not mount the filesystem at the correct time, or at the correct place. There's not a lot fwupd can do in this case.
+To debug, you can use `sudo /usr/bin/fwupdtool esp-list --verbose` and most commonly you'll see a warning about `GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.UDisks2 was not provided by any .service files` -- in this case you can either install UDisks and restart your computer, or manually set `OverrideESPMountPoint` in `/etc/fwupd/uefi.conf`.
+
+**NOTE:** If not using udisks then fwupd will be unable to mount and unmount the ESP as required. In this case the ESP should be mounted at startup, before fwupd is loaded and then remain mounted.
