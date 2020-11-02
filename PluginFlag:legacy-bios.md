@@ -6,4 +6,4 @@ The `WARNING: Firmware can not be updated in legacy BIOS mode` will show if you 
 
 This warning can be ignored if UEFI firmware updates are not desired. It can be disabled by adding `DisabledPlugins=test;invalid;uefi` to `/etc/fwupd/daemon.conf`.
 
-WARNING: If you change your BIOS mode from _UEFI CSM/legacy_ to _UEFI_ then you may have to reinstall all installed operating systems. A UEFI system requires an ESP partition and Linux installers do not typically create an ESP when run in legacy mode.
+**WARNING: **If you change your BIOS mode from _UEFI CSM/legacy_ to _UEFI_ then you may have to reinstall all installed operating systems. A UEFI system requires an ESP partition and Linux installers do not typically create an ESP when run in legacy mode.
