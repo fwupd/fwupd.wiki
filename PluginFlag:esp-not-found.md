@@ -4,6 +4,29 @@ At startup fwupd checks to see if the ESP partition can be found using UDisks. T
 
 The `WARNING: UEFI ESP partition not detected or configured` will show if there was no ESP configured.
 
-To debug, you can use `sudo /usr/bin/fwupdtool esp-list --verbose` and most commonly you'll see a warning about `GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.UDisks2 was not provided by any .service files` -- in this case you can either install UDisks and restart your computer, or manually set `OverrideESPMountPoint` in `/etc/fwupd/uefi.conf`.
+# Causes
+This error is commonly caused by the following scenarios:
+* UDisks is not installed
+* EFI system partition is not detected by UDisks
+* EFI system partition is not mounted
+* EFI system partition is not mounted read-write
+* EFI system partition is not mounted in recognized common paths (`/boot`, `/boot/efi`, or `/esp`)
+* EFI system partition is formatted an unrecognized filesystem
+* EFI system partition is corrupt
+
+To debug, you can use `sudo /usr/bin/fwupdtool esp-list --verbose` and most commonly you'll see a warning about `GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.UDisks2 was not provided by any .service files` - in this case you can install UDisks and restart your computer.
+
+The alternative to installing UDsisk is to manually set `OverrideESPMountPoint` in `/etc/fwupd/uefi.conf`.
+
+Restart the daemon after making this change:
+
+For regular installation:
+```
+# systemctl restart fwupd.service
+```
+For a snap installation:
+```
+# systemctl restart snap.fwupd.fwupd.service
+```
 
 **NOTE:** If not using udisks then fwupd will be unable to mount and unmount the ESP as required. In this case the ESP should be mounted at startup, before fwupd is loaded and then remain mounted.
