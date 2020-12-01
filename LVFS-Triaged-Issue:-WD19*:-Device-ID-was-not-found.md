@@ -13,6 +13,8 @@ Code has been included in the [1.5.X](https://github.com/fwupd/fwupd/commit/838a
 ## Solution
 Perform the upgrade a second time, or update to a newer version of fwupd.
 The solution is included in the following fwupd versions:
+```
 1_3_X: 1.3.12
 1_4_X: 1.4.3
 1_5_X: 1.5.0
+```
