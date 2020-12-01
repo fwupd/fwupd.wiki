@@ -2,7 +2,7 @@
 ```
 "Plugin": "thunderbolt"
 "RuntimeVersion(org.freedesktop.fwupd)" < "1.5.3"
-"RuntimeVersion(org.kernel)" > "5.7"
+"RuntimeVersion(org.kernel)" > "5.4"
 "UpdateError": "device version not updated on success"
 
 ```
