@@ -5,12 +5,14 @@
 
 ```
 ## Summary:
-The exact device was missing when trying to perform the update.  When this issue occurs a device within the dock is operating in an unintended state.
+The wrong plugin was being used to flash the firmware update for the MST hub.  This is an unintended behavior in older fwupd versions.
 
 ## Mitigation:
-This particular issue is not yet fixed in the fwupd codebase as it's not easily reproducible to collect enough verbose logs.  Filing a bug with fwupd would be useful for the fwupd maintainers to fix the issue.
+Code has been included in the [1.5.X](https://github.com/fwupd/fwupd/commit/838ae163e33edff682874ef0930f24da58643662#diff-9a5b07c246d05444f08eb61575c60e1b66121d1cd1740d4ae2f6983fdf8e6e49), [1.4.x](https://github.com/fwupd/fwupd/commit/1e9118726ff9fce15241c6ef9fe1ef81a87e32e7)and [1.3.X](https://github.com/fwupd/fwupd/commit/545edc55a8a5151a97463b3b330be585afa3ebc3) branches that will prevent the Synaptics MST plugin from performing updates.  Updates will be performed using the dell-dock plugin.
 
-If possible don't unplug your dock, any peripherals attached to the dock or reboot your computer until you've collected the appropriate logs to file a bug.
-
-[File a bug](https://github.com/fwupd/fwupd/issues/new?assignees=&labels=bug&template=bug-report-wd19.md&title=)
-
+## Solution
+Perform the upgrade a second time, or update to a newer version of fwupd.
+The solution is included in the following fwupd versions:
+1_3_X: 1.3.12
+1_4_X: 1.4.3
+1_5_X: 1.5.0
