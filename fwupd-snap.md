@@ -1,9 +1,8 @@
 # Summary
-Fully featured _classic_ fwupd snaps are published to the [snap store](https://snapcraft.io/fwupd) for x86 architectures.
+Fully featured _classic_ fwupd snaps are published to the [snap store](https://snapcraft.io/fwupd) for the 64-bit x86 architecture.
 
 * Tip of tree (master) builds are published to the edge channel
-* Right after release, stable builds will be published to the candidate channel
-* 1 week after release, candidate channel builds will be promoted to the stable channel
+* Right after release, stable builds will be published stable channel
 
 # Usage
 ## Installation
@@ -27,3 +26,6 @@ For example to get devices you would run:
 ```
 # fwupd.fwupdmgr get-devices
 ```
+
+# Notes
+For UEFI updates to detect the EFI system partition (ESP) requires that the host includes udisks2 2.7.2 or later.  If this version is not available, the ESP will need to be hardcoded in `/root/snap/fwupd/current/etc/fwupd/uefi.conf`.
