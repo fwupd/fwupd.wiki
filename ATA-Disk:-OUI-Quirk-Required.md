@@ -1,6 +1,10 @@
 # OUI Quirk Required
 
-Hello! You're looking at this page because you noticed some output in the `fwupd` or `fwupdtool` log. The first thing to do is to check https://github.com/fwupd/fwupd/blob/master/plugins/ata/ata.quirk to see if your oui quirk has been reported and fixed already. You might be running a very old version of fwupd, and there's no need to report an issue if we've fixed it already in a later version.
+Hello! You're looking at this page because you noticed some output in the `fwupd` or `fwupdtool` log.
+
+You can now ignore this request since [a workaround](https://github.com/fwupd/fwupd/pull/2716) has been merged.
+
+If you need to fix this to remove the warning, the first thing to do is to check https://github.com/fwupd/fwupd/blob/master/plugins/ata/ata.quirk to see if your oui quirk has been reported and fixed already. You might be running a very old version of fwupd, and there's no need to report an issue if we've fixed it already in a later version.
 
 ## Unknown Values
 
