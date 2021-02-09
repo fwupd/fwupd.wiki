@@ -5,7 +5,8 @@ All newly submitted plugins should have the following checklist reviewed.
 - [ ] Fill out `README.md` with update protocol
 - [ ] Fill out `README.md` with any custom quirks and flags
 - [ ] Fill out `README.md` with the vendor ID security value
-- [ ] CI run for at least one target
+- [ ] Implement `FuFirmware->write()` and include at least one fuzzer testcase in `src/fuzzing/firmware` for any custom `FuFirmware` subclass
+- [ ] CI run of the plugin for at least one target
 - [ ] Document targets CI isn't currently run and the reasons (i.e. minimum versions needed or distribution limitations etc).
 
 # Using the checklist
