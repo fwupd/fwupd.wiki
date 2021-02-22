@@ -1,6 +1,6 @@
 # Background
 
-When fwupd is compiled with UEFI support (`plugin_uefi=true`) during startup `fwupd` checks to see if the UEFI runtime is available
+When fwupd is compiled with UEFI support (`plugin_uefi=true`) during startup `fwupd` checks to see if the UEFI runtime is available.
 If the plugin startup fails, a message is shown with a link to this page.
 
 The `WARNING: Firmware can not be updated in legacy BIOS mode` will show if you are running on a system with only legacy BIOS or most commonly, a UEFI BIOS in "CSM compatibility mode". If this is detected then UEFI runtime functions are not available. This includes the ability to schedule firmware updates.
