@@ -12,13 +12,7 @@ Fox example you can install dependencies using something like this:
 ```
 
 ### Generate the build script
-Any missing build time dependencies will be mentioned while running:
-
-`# meson`.
-
-On Debian and Ubuntu distributions you may find that a majority of the dependencies can be resolved by using the command 
-
-`# apt build-dep fwupd`
+Any missing build time dependencies will be mentioned while running `meson`.
 
 #### Create meson build script
 
