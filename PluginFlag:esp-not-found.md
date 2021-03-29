@@ -13,10 +13,11 @@ This error is commonly caused by the following scenarios:
 * EFI system partition is not mounted in recognized common paths (`/boot`, `/boot/efi`, or `/esp`)
 * EFI system partition is formatted an unrecognized filesystem
 * EFI system partition is corrupt
+* EFI system partition is a member of a RAID array
 
 To debug, you can use `sudo /usr/bin/fwupdtool esp-list --verbose` and most commonly you'll see a warning about `GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.UDisks2 was not provided by any .service files` - in this case you can install UDisks and restart your computer.
 
-The alternative to installing UDsisk is to manually set `OverrideESPMountPoint` in `/etc/fwupd/uefi_capsule.conf` (formerly `uefi.conf`).
+If you can't solve the problem by installing UDisks you should manually set `OverrideESPMountPoint` in `/etc/fwupd/uefi_capsule.conf` (formerly `uefi.conf`).
 
 Restart the daemon after making this change:
 
