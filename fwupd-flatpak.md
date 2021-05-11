@@ -19,7 +19,7 @@ Fwupdtool exercises all plugins available for fwupd, but must be executed as roo
 ## Supported devices
 To see the devices supported:
 ```
-# flatpak run org.freedesktop.fwupd get-devices
+# sudo -i flatpak run org.freedesktop.fwupd get-devices
 ```
 
 ## Installing CAB files
@@ -32,5 +32,5 @@ cp firmware.cab $XDG_DOWNLOAD_DIR
 
 Then execute the installation like this:
 ```
-# flatpak run org.freedesktop.fwupd install $XDG_DOWNLOAD_DIR/firmware.cab
+# sudo -i flatpak run org.freedesktop.fwupd install $XDG_DOWNLOAD_DIR/firmware.cab
 ```
