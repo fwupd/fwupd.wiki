@@ -7,6 +7,7 @@ The `WARNING: UEFI ESP partition not detected or configured` will show if there 
 # Causes
 This error is commonly caused by the following scenarios:
 * UDisks is not installed
+* The UDisks service has not been started
 * EFI system partition is not detected by UDisks
 * EFI system partition is not mounted
 * EFI system partition is not mounted read-write
