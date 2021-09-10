@@ -48,7 +48,7 @@ By default everything is placed into `/usr/local` and most systems won't know ho
 Create `/etc/dbus-1/system-local.conf` with following contents:
 ```
 <busconfig>
-    <includedir>/usr/local/etc/dbus-1/system.d</includedir>
+    <includedir>/usr/local/share/dbus-1/system.d</includedir>
 </busconfig>
 ```
 Reload dbus daemon
