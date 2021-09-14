@@ -3,13 +3,10 @@
 fwupd uses the [Meson build system](http://mesonbuild.com/) for compilation.
 All building is done in a temporary directory, and autotools is not required.
 
-### Install build dependencies
-Build dependencies are documented in `./contrib/ci/dependencies.xml`.  A helper script to list them for distros is available in `./contrib/ci/generate_dependencies.py`.  You can pass that into various package managers for installation then.
+### Preparing
+A helper script is provided in `./contrib/setup` that can be used to configure your machine for compilation and for contribution.  Running this script interactively will prompt you to set up missing build dependencies as well as set up your environment so that any commits you use are adjusted for fwupd project style as described in https://github.com/fwupd/fwupd/blob/master/CONTRIBUTING.md
 
-Fox example you can install dependencies using something like this:
-```
-./contrib/ci/generate_dependencies.py -o ubuntu | sudo xargs apt install -y
-```
+This will also offer to configure the system to allow you to launch from `/usr/local` if desirable.
 
 ### Generate the build script
 Any missing build time dependencies will be mentioned while running `meson`.
@@ -43,9 +40,9 @@ Compilation is executed by one command:
 
 ### Configure dbus to let daemon start
 
-By default everything is placed into `/usr/local` and most systems won't know how to manage dbus services from `/usr/local`.
+If you didn't use the `contrib/setup` script, then by default everything is placed into `/usr/local` and most systems won't know how to manage dbus services from `/usr/local`.
 
-Create `/etc/dbus-1/system-local.conf` with following contents:
+You can either re-run that script or manually create `/etc/dbus-1/system-local.conf` with following contents:
 ```
 <busconfig>
     <includedir>/usr/local/share/dbus-1/system.d</includedir>
