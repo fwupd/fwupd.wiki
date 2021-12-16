@@ -17,7 +17,7 @@ If you are having problems and are running an earlier version than this, **pleas
 
 ## Analysis
 
-In order to conclude what type of failure this is, fwupd has the ability to demonstrate the construction of PCR0 using TPM event log in a tool called `fwupdtpmevelog`.
+In order to conclude what type of failure this is, fwupd has the ability to demonstrate the construction of PCR0 using TPM event log in a tool called `fwupdtpmevlog`.
 
 Please file a bug report to https://github.com/fwupd/fwupd and include the output of this tool when run as root:
 
