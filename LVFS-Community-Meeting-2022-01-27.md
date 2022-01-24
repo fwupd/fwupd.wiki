@@ -1,12 +1,10 @@
-# LVFS Community Meeting #1: “Alternate firmware for EOL hardware”
+# LVFS Community Meeting #1
 
 To be provisionally held at 1800 GMT on Thursday NOT CONFIRMED 27th January 2022 DO NOT GET EXCITED YET.
 
-***
+## “Alternate firmware for EOL hardware”
 
 It is insanity to throw a perfectly working machine into landfill just because it’s considered EOL by the original hardware vendor and no longer receiving security updates. If we can help provide alternate firmware, these machines provide inexpensive access for education and employment for those otherwise unable to afford devices.
-
-***
 
 ## Meeting Agenda, for 50 minutes:
 
