@@ -1,6 +1,6 @@
 # LVFS Community Meeting #1
 
-To be provisionally held at 1800 GMT on Thursday NOT CONFIRMED 27th January 2022 DO NOT GET EXCITED YET.
+To be provisionally held at [1700 GMT](https://everytimezone.com/s/fbd1d33a) on Friday NOT CONFIRMED 28th January 2022 DO NOT GET EXCITED YET.
 
 ## “Alternate firmware for EOL hardware”
 
