@@ -17,3 +17,8 @@ I’m not intending this to be terribly formal, so they’ll be no chairman, sec
 **We are using Chatham House Rule:** This means you can discuss in public all the things that we talked about in the meeting, but you can’t mention about _who_ said it or even hint at the _employer_ they work for. If you join the meeting, then you agreed to this; the meeting is also not recorded for this reason. If you’re unsure what this means, ask Richard for advice before you post stuff to social media.
 
 Also, a reminder. As we’re using the GNOME BigBlueButton instance, the [GNOME Code of Conduct](https://wiki.gnome.org/Foundation/CodeOfConduct) is in effect. This means you have to be friendly, empathetic, respectful, considerate, patient and generous. Also please try to be concise!
+
+## Links
+
+* https://gitlab.com/fwupd/lvfs-website/-/merge_requests/1207
+* https://github.com/fwupd/fwupd/pull/4216
