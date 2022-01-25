@@ -1,4 +1,4 @@
-To be provisionally held at [1700 GMT](https://everytimezone.com/s/fbd1d33a) on Friday 28th January 2022.
+To be held at [1700 GMT](https://everytimezone.com/s/fbd1d33a) on Friday 28th January 2022.
 
 ## “Alternate firmware for EOL hardware”
 
