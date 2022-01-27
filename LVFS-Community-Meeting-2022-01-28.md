@@ -6,9 +6,8 @@ It is insanity to throw a perfectly working machine into landfill just because i
 
 ## Meeting Agenda, for 50 minutes:
 
-* 10 second introductions: raise your hand in BBB, and then just go for it when I say your name. Really just _name_, and _the reason you're here_. If you don't want to do an introduction, just don't raise your hand. Lurking is perfectly fine.
 * Richard to give 5 minute introduction on the problem space (no slides)
-* Open discussion, but please raise your hand if you want to speak!
+* Open discussion, but please raise your hand if you want to speak! If it's the first time you've spoken in the meeting, please give a 10 second introduction: Really just _name_, and _the reason you're here_.
 
 Lets try BigBlueButton first, if that fails we’ll move to Zoom or Google Meet instead. I’ll update this wiki page if BBB is unusable and we’re using something else. The joining URL is https://meet.gnome.org/ric-8f2-vdl-upe with access code 204454
 
