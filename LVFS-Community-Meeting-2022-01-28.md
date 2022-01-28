@@ -22,3 +22,18 @@ Also, a reminder. As we’re using the GNOME BigBlueButton instance, the [GNOME 
 * https://gitlab.com/fwupd/lvfs-website/-/merge_requests/1207
 * https://github.com/fwupd/fwupd/pull/4216
 * https://lists.linuxfoundation.org/mailman/listinfo/lvfs-general
+
+## Notes
+
+(_Many thanks to Ian Oliver for help with the notes, feel free to expand or add – it’s a wiki after-all..._)
+
+A few dozen people, the points discussed:
+
+* The legality and ethics of installing new firmware onto EOL devices, eg: putting coreboot on a Lenovo laptop/Chromebook/router etc. Who becomes responsible if something goes wrong, warranties, DMCA and take-down notices, who supports this etc?
+* How to redistribute microcode and ACMs? The latter having a much more restrictive license.
+* Maybe we could update the ME firmware as well? Or neuter if with MECleaner if no update was available and critical security weaknesses were present.
+* The LVFS' work to provide trust through a transparency log of firmware updates
+* One participant posted a link to this video: https://www.youtube.com/watch?v=wCI6YYLdJm4 on UEFI
+* Coreboot and uboot, tow-boot (for Arm)
+* Supply-chain security briefly discussed
+* TPM firmware and attestation
