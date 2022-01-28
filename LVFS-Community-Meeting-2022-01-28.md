@@ -21,3 +21,4 @@ Also, a reminder. As we’re using the GNOME BigBlueButton instance, the [GNOME 
 
 * https://gitlab.com/fwupd/lvfs-website/-/merge_requests/1207
 * https://github.com/fwupd/fwupd/pull/4216
+* https://lists.linuxfoundation.org/mailman/listinfo/lvfs-general
