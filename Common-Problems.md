@@ -17,3 +17,7 @@ This will be fixed to automatically create the directory in fwupdate 10.
 
 ### could not find shim or fwup on ESP: No such file or directory
 This means that the fwupdate bootloader was not installed to the EFI system partition. If your distribution package doesn't automatically do it, you will have to manually copy it to the proper location on the EFI system partition. See also [Missing-ESP-binaries](https://github.com/hughsie/fwupd/wiki/LVFS-Triaged-Issue:-Missing-ESP-binaries).
+
+### I see a "Linux-Firmware-Updater" in my boot menu, but selecting it does nothing
+
+This means that fwupd has successfully prepared the system to install updates on boot, but the system cannot boot into this mode (e.g., selecting it just [immediately returns to the boot menu](https://github.com/fwupd/firmware-lenovo/issues/85), without any error). This may be a system-specific issue with MBR partition tables. Converting the drive to a GPT partition table may help.
