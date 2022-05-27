@@ -8,7 +8,7 @@ The `WARNING: Firmware can not be updated in legacy BIOS mode` will show if you 
 This warning can be ignored if UEFI firmware updates are not desired. It can be disabled by adding
 
 ```
-DisabledPlugins=test;invalid;uefi
+DisabledPlugins=test;invalid;bios
 ```
 to `/etc/fwupd/daemon.conf` or by recompiling without UEFI support.
 
