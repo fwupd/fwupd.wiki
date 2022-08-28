@@ -32,4 +32,4 @@ The UEFI revocation database is corrupted.  You should upgrade or reset your fir
 The UEFI firmware revocation database is hashes that should be revoked.  Hashes that are revoked contain vulnerabilities that can be used to compromise the UEFI secure boot trust chain.  You should check with your distribution provider or BIOS provider for mitigations.
 
 ### UEFI Secure Boot: Disabled
-UEFI secure boot ensures a trust chain stemming through the entire boot process until the kernel is loaded.  If secure boot is disabled an untrusted element can be loaded during bootup.  You should enable secure boot
+UEFI Secure Boot ensures a trust chain stemming through the entire boot process until the kernel is loaded.  If secure boot is disabled an untrusted element can be loaded during bootup.  You should enable UEFI Secure Boot.
