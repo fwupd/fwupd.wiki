@@ -36,6 +36,8 @@ To fix this issue either:
 
 Some information on how to convert an unencrypted swap partition is available here: https://blogs.gnome.org/hughsie/2020/05/14/converting-to-encrypted-swap/
 
+NOTE: There is a bug in fwupd where encrypted swap stored within LVM2 [is not detected properly](https://github.com/fwupd/fwupd/issues/4969).  If you have this configuration, you can ignore this error for now.
+
 ### fwupd plugins: Tainted
 The fwupd daemon on the system is running untrusted code.  The calculation for Host Security ID can't be trusted.
 
