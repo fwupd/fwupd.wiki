@@ -18,3 +18,9 @@ This is an [issue](https://bugs.launchpad.net/dell/+bug/1990179) with some syste
 
 # General Solution
 Even if this binary is unused, fwupd won't have any means to understand user intent.  So to continue applying the update, either update the binary to a newer version or remove the binary from the disk.
+
+# A User Adds . .
+
+In my case, the file that the update complained about was `/boot/efi/EFI/BOOT/bkpbootx64.efi`. I discovered that that file was a year older than the other files within the same directory. A websearch [disclosed](https://askubuntu.com/questions/778663/what-is-the-difference-between-windows-uefi-bootmgfw-efi-and-windows-uefi-bkpboo#778705) that the file was 'a backup regularly created by Boot-Repair.' [Boot-Repair](https://help.ubuntu.com/community/Boot-Repair) is a third-party program that is designed to be used on Ubuntu and which one an use - with caution - on Ubuntu-derivatives such as Linux Mint. I am on Mint and had used the program. I deleted the backup file, i.e. `/boot/efi/EFI/BOOT/bkpbootx64.efi`. I told fwupd to do the update. I rebooted fwupd gave little sign of having done the update but running fwupd again suggested that the update had indeed been performed; and my system seems to continue to work perfectly well.
+
+Another user found [the following](https://github.com/fwupd/fwupd/issues/5035). 'My problem was that I had a very old /boot/efi/EFI/ubuntu from a previous install. I am running Fedora. So the very old ubuntu components were not being updated, blocking the UEFI dbx update.'
