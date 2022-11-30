@@ -32,5 +32,15 @@ I solved the problem like this:
 - download and install https://sourceforge.net/projects/grub2win/ while being logged in as administrator 
 - accept the download and installation of GNU Grub etc. They’ll be removed automatically when deinstalling Grub2Win. Just accept all the defaults.
 - Once installed, you can run Grub2Win.
-- select EFI partition operations. On a dual boot system with two hard drives, you’ll see two lines with browse before them. Locate the line with “This is the Windows EFI Partion” and press browse. Enter the boot subdirectory and check the date of your bootx64.efi file. 
-- press dance
+- Select EFI partition operations. On a dual boot system with two hard drives, you’ll see two lines with browse before them. Locate the line with “This is the Windows EFI Partion” and press browse. Enter the boot subdirectory and check the date of your bootx64.efi file. 
+- Press cancel and in the pull-down menu of the same line, select “Backup the EFI-partition files” and press apply actions.
+- Open the backup folder. You can notice the location in update.log window.
+- Make a copy of your EFI backup folder in a safe place, but not under c:\grub2 as this will be removed later.
+- Now, open the the original EFI backup folder under C and replace the outdated bootx64.efi with the one that was previously extracted from the Win 11 iso.
+- Select restore the EFI partition files, press apply actions and select the folder to restore
+- You’re basically done now. Use browse again to verify the outdated file has been replaced with a new one.
+- Now remove the grub2 program by opening the control panel - uninstall programs - Grub2Win.
+- You will get an error that Grub2Win cannot find your Linux EFI file on the other disk, and that the system will reboot in Windows. That’s easy to rectify afterwards in the BIOS.
+- If Grub2Win ask to completely remove Grub2Win: select yes.
+- Now reboot, enter the bios and reorder the boot sequence. 
+That’s it. Fwupdmgr should be able to download everything now
