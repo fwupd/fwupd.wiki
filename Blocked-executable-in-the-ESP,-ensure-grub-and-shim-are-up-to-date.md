@@ -19,6 +19,8 @@ This is an [issue](https://bugs.launchpad.net/dell/+bug/1990179) with some syste
 # General Solution
 Even if this binary is unused, fwupd won't have any means to understand user intent.  So to continue applying the update, either update the binary to a newer version or remove the binary from the disk.
 
+In other words, the `/boot/` partition is shared among all the OSes installed on your machine. When installing a new OS, you will typically get a new directory added to `/boot/efi/EFI/` for that new OS. Cleaning up older directories for OSes you don't use any longer is up to you. Keeping all the OSes you do use up to date is up to you. If your firmware update is blocked, delete any sub-directories of OSes you no longer use, and get updates for the OSes that need it.
+
 # A User Adds . .
 
 In my case, the file that the update complained about was `/boot/efi/EFI/BOOT/bkpbootx64.efi`. I discovered that that file was a year older than the other files within the same directory. A websearch [disclosed](https://askubuntu.com/questions/778663/what-is-the-difference-between-windows-uefi-bootmgfw-efi-and-windows-uefi-bkpboo#778705) that the file was 'a backup regularly created by Boot-Repair.' [Boot-Repair](https://help.ubuntu.com/community/Boot-Repair) is a third-party program that is designed to be used on Ubuntu and which one an use - with caution - on Ubuntu-derivatives such as Linux Mint. I am on Mint and had used the program. I deleted the backup file, i.e. `/boot/efi/EFI/BOOT/bkpbootx64.efi`. I told fwupd to do the update. I rebooted fwupd gave little sign of having done the update but running fwupd again suggested that the update had indeed been performed; and my system seems to continue to work perfectly well.
