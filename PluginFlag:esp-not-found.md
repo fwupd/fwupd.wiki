@@ -15,6 +15,7 @@ This error is commonly caused by the following scenarios:
 * EFI system partition is formatted an unrecognized filesystem
 * EFI system partition is corrupt
 * EFI system partition is a member of a RAID array
+* EFI system partition on a GUID partition table with a wrong partition type GUID [#6024](https://github.com/fwupd/fwupd/issues/6024)
 
 To debug, you can use `sudo /usr/bin/fwupdtool esp-list --verbose` and most commonly you'll see a warning about `GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.UDisks2 was not provided by any .service files` - in this case you can install UDisks and restart your computer.
 
