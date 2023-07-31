@@ -1,8 +1,9 @@
 # Summary
-Fully featured _classic_ fwupd snaps are published to the [snap store](https://snapcraft.io/fwupd) for the 64-bit x86 architecture.
+Fully featured confined fwupd snaps are published to the [snap store](https://snapcraft.io/fwupd) for the 64-bit x86 architecture.
 
 * Tip of tree (master) builds are published to the edge channel
-* Right after release, stable builds will be published stable channel
+* Right after release, stable builds will be published candidate channel
+* About one week after release, stable builds will be published stable channel
 
 # Usage
 ## Installation
@@ -14,7 +15,7 @@ For example to remove on Ubuntu:
 
 To install the snap:
 ```
-# snap install fwupd --classic
+# snap install fwupd
 ```
 To use an alternative channel use the `--edge` or `--candidate` argument.
 
