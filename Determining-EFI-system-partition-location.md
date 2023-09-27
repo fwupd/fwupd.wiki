@@ -10,6 +10,7 @@ This error is commonly caused by the following scenarios:
 * EFI system partition is not mounted read-write
 * EFI system partition is not mounted in recognized common paths (`/boot`, `/boot/efi`, or `/esp`)
 * EFI system partition is formatted an unrecognized filesystem
+* EFI system partition is marked as the wrong type, it should be `EFI System`
 * EFI system partition is corrupt
 
 # Solutions
