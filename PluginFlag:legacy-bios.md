@@ -10,6 +10,6 @@ This warning can be ignored if UEFI firmware updates are not desired. It can be 
 ```
 DisabledPlugins=test;invalid;bios
 ```
-to `/etc/fwupd/daemon.conf` or by recompiling without UEFI support.
+to `/etc/fwupd/fwupd.conf` or `/etc/fwupd/daemon.conf` (depending on fwupd version) or by recompiling without UEFI support.
 
 **WARNING:** If you change your BIOS mode from _UEFI CSM/legacy_ to _UEFI_ then you may have to reinstall all installed operating systems. A UEFI system requires an ESP partition and Linux installers do not typically create an ESP when run in legacy mode.
