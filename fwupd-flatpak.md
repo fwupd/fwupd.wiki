@@ -14,7 +14,7 @@ $ flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub
 ```
 
 # Usage
-Fwupdtool exercises all plugins available for fwupd, but must be executed as root.  It doesn't support network access so CAB files must be downloaded in advance.
+Fwupdtool exercises all plugins available for fwupd, but must be executed as root.
 
 ## Supported devices
 To see the devices supported:
@@ -22,15 +22,16 @@ To see the devices supported:
 # sudo -i flatpak run org.freedesktop.fwupd get-devices
 ```
 
-## Installing CAB files
-Visit https://fwupd.org and manually download an applicable CAB file.
+## Updating devices
 
-To install the CAB you will need to copy it your `XDG_DOWNLOAD_DIR`
+Execute the installation like this:
 ```
-cp firmware.cab $XDG_DOWNLOAD_DIR
+# sudo -i flatpak run org.freedesktop.fwupd update
 ```
 
-Then execute the installation like this:
+## Installing firmware manually
+
+Execute the installation like this:
 ```
 # sudo -i flatpak run org.freedesktop.fwupd install $XDG_DOWNLOAD_DIR/firmware.cab
 ```
