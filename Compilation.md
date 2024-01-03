@@ -13,14 +13,14 @@ Any missing build time dependencies will be mentioned while running `meson`.
 
 #### Create meson build script
 
- `# meson build`
+ `# meson setup build`
 
 #### Compilation options
 The default compilation options are documented in `meson_options.txt` in the root of the build tree.
 If you would like to override any option. you can do so when generating the build rules.
 For example to disable the *DELL* plugin on meson 0.44.0+ you would run meson like this:
         
-`# meson build -Dplugin_dell=false`
+`# meson setup build -Dplugin_dell=false`
 
 #### Linker options
 It is known that using `-Wl,-Bsymbolic-functions` will cause runtime failures.  Be sure to remove this from your `LDFLAGS` before compiling.  See https://github.com/hughsie/fwupd/issues/1077 for an example.
@@ -52,6 +52,13 @@ Reload dbus daemon
 ```
 # systemctl reload dbus.service
 ```
+
+### `error while loading shared libraries` while running
+
+Some Linux distributions don't configure `/usr/local/lib` or `/usr/local/lib64` to the library search path.
+To fix add the library path to a conffile in `/etc/ld.so.conf.d/` and run `sudo ldconfig`.
+
+`./contrib/setup` will also prompt to set this up for you.
 
 ## Runtime dependencies
 Some plugins have additional runtime dependencies.  Notable:
