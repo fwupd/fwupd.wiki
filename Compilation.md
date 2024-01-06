@@ -1,12 +1,16 @@
-## Compiling
+# Compiling
 
 fwupd uses the [Meson build system](http://mesonbuild.com/) for compilation.
-All building is done in a temporary directory, and autotools is not required.
+All building is done in a temporary directory as a non-root user, and autotools is not required.
 
-### Preparing
-A helper script is provided in `./contrib/setup` that can be used to configure your machine for compilation and for contribution.  Running this script interactively will prompt you to set up missing build dependencies as well as set up your environment so that any commits you use are adjusted for fwupd project style as described in https://github.com/fwupd/fwupd/blob/master/CONTRIBUTING.md
+## fwupd development environment
+The fwupd development environment is utilized to perform builds and run a development fwupd release without conflicting with the system fwupd package.
+It is further described in the [fwupd building documentation](https://fwupd.github.io/libfwupdplugin/building.html).
 
-This will also offer to configure the system to allow you to launch from `/usr/local` if desirable.
+
+## Compiling outside of fwupd development environment
+The same helper script `./contrib/setup` that is used to configure the fwupd development environment on your machine is used when you will compile outside of that environment.  However it is suggested for **most users to use the fwupd development environment**.
+Running this script interactively will prompt you to set up missing build dependencies as well as set up your environment so that any commits you use are adjusted for fwupd project style as described in https://github.com/fwupd/fwupd/blob/master/CONTRIBUTING.md
 
 ### Generate the build script
 Any missing build time dependencies will be mentioned while running `meson`.
