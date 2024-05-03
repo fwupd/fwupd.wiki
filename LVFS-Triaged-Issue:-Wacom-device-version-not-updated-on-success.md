@@ -5,7 +5,7 @@
 ```
 
 ## Summary
-The Wacom plugin had a regression between 1.9.10 and 1.9.13 that meant the new version was not queried at the correct time -- although the update was actually completed successfully.
+The Wacom plugin had a regression starting on 1.9.11 that meant the new version was not queried at the correct time -- although the update was actually completed successfully.
 
 ## Solution
-1. Update to fwupd >= 1.9.15.
+1. Update to fwupd >= 1.9.16.
