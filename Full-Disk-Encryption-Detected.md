@@ -16,3 +16,6 @@ If you encounter this message, chances are you have a dual boot setup with a Win
 Alternatively, you can install the BIOS update from Windows, which will then temporarily disable BitLocker during the installation procedure.
 
 Similarly, if BitLocker is disabled on Windows, you can ignore the warning and proceed with the installation via fwupd. See https://github.com/fwupd/fwupd/issues/4400 for more information on this.
+
+## Using Windows 10/11 and didn't set up Bitlocker?
+Your device might have had Device Encryption automatically enabled. See https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/#device-encryption on what circumstances it would be triggered automatically
