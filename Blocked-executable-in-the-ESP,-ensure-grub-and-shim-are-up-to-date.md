@@ -46,3 +46,14 @@ I solved the problem like this:
 - If Grub2Win ask to completely remove Grub2Win: select yes.
 - Now reboot, enter the bios and reorder the boot sequence. 
 That’s it. Fwupdmgr should be able to download everything now
+
+# Another-other User Adds . .
+On a new Thinkpad T14 Gen4, I removed Windows and put Arch Linux.
+fwupmgr update failed.
+1) I had first partition mounted on /boot, I unmounted it, created /boot/efi and mounted the first partition in /boot/efi
+2) I had multiple useless boot entries (Windows, and a second Linux). I compared `efibootmgr` output to `ls -la /dev/disk/by-partuuid/`, I removed useless entries with `efibootmanager -b index_of_entry -B` ( index_of_entry=1 or 2,... see [here](https://www.tecporto.pt/wiki/index.php/Removing_an_entry_from_the_UEFI_boot_list_%28Linux%29))
+3) fwupdmgr updated !!
+
+As [LinuxOnTheDesktop](https://github.com/LinuxOnTheDesktop) said in [Issue 5121](https://github.com/fwupd/fwupd/issues/5121), people who run into this problem should be given more guidance, not be told to find themselves solution and to put it on the wiki.
+
+If that helps someone, I will be glad. 
