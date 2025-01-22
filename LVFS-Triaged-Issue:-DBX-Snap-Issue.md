@@ -6,7 +6,7 @@
 ```
 
 ## Summary:
-UDisks is now required to list, mount and check ESP volumes. Failing to check files in the ESP volumes may result in a system that is no longer possible to boot.
+fwupd has to use an out-of-band interface to update the dbx efivar on systems with snap.
 
 ## Solution:
 Either install the non-snap fwupd package for your distro, or update to a snap version that [includes the fix](https://github.com/canonical/snapd/pull/14541).
