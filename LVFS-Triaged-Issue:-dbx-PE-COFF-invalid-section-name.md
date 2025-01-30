@@ -8,4 +8,7 @@
 A PE/COFF file in the ESP was not valid, and does not have a PE/COFF section name.
 
 ## Solution:
-* Update VeraCrypt to a version that has fixed https://github.com/veracrypt/VeraCrypt/issues/1480
+* update fwupd to a version that includes https://github.com/fwupd/fwupd/pull/8419 -- i.e. >= 2.0.5 or >= 1.9.29
+
+## See also
+* https://github.com/veracrypt/VeraCrypt/issues/1480
