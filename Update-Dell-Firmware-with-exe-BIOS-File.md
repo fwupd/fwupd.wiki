@@ -23,8 +23,7 @@ You can find the device ID by running `fwupdtool get-devices`. It may also work 
 
 ## Using the Python Script
 
-The script is located at  
-[contrib/firmware_packager/install_dell_bios_exe.py](https://github.com/fwupd/fwupd/blob/main/contrib/firmware_packager/install_dell_bios_exe.py)
+The script is located at [contrib/firmware_packager/install_dell_bios_exe.py](https://github.com/fwupd/fwupd/blob/main/contrib/firmware_packager/install_dell_bios_exe.py).
 
 Usage:
 ```sh
