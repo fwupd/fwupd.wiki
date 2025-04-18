@@ -1,7 +1,7 @@
-> [!NOTICE]  
+> [!NOTE]  
 > This is not an official method to upgrade the BIOS, although it is supported. All procedures worked for the author, but **your mileage may vary**.
 
-> [!NOTICE]  
+> [!NOTE]  
 > These procedures _may_ work for other vendors like Lenovo, but they have only been tested on a Dell laptop.
 
 Dell provides `.exe` files for the latest BIOS versions on its website. Sometimes, these updates appear there earlier than on LVFS. Firmware updates using `.exe` files are not supported by the `fwupdmgr install` command, but there are two alternative methods:
