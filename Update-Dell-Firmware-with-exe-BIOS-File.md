@@ -32,5 +32,4 @@ python3 install_dell_bios_exe.py <.exe file path> <device ID>
 
 The device ID is optional here as well.
 
-Another script in the same `contrib/` folder, [firmware_packager.py](https://github.com/fwupd/fwupd/blob/main/contrib/firmware_packager/firmware_packager.py),  
-can extract a `.cab` file from the `.exe`. You can then install it using `fwupdmgr install`, which allows detection of whether the version is newer than the one already installed.
+Another script in the same `contrib/` folder, [firmware_packager.py](https://github.com/fwupd/fwupd/blob/main/contrib/firmware_packager/firmware_packager.py), can extract a `.cab` file from the `.exe`. You can use it with `fwupdmgr install`, which allows detection of whether the version is newer than the one already installed.
