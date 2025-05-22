@@ -8,4 +8,4 @@
 The efivarfs filesystem was not mounted with write permissions.
 
 ## Solution:
-* Change the permissions of efivarfs in `/etc/fstab' from `ro` to `rw` and retry the update.
+* Change the permissions of efivarfs in `/etc/fstab` from `ro` to `rw` and retry the update.
