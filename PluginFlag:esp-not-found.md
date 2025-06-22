@@ -20,7 +20,7 @@ This error is commonly caused by the following scenarios:
 
 To debug, you can use `sudo /usr/bin/fwupdtool esp-list --verbose` and most commonly you'll see a warning about `GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.UDisks2 was not provided by any .service files` - in this case you can install UDisks and restart your computer.
 
-If you can't solve the problem by installing UDisks you should manually set `EspLocation` in the **[fwupd]** section of `/etc/fwupd/fwupd.conf` (on Debian it's `/etc/fwupd/daemon.conf`).
+~~If you can't solve the problem by installing UDisks you should manually set `EspLocation` in the **[fwupd]** section of `/etc/fwupd/fwupd.conf` (on Debian it's `/etc/fwupd/daemon.conf`).~~
 
 Restart the daemon after making this change:
 
@@ -33,4 +33,4 @@ For a snap installation:
 # systemctl restart snap.fwupd.fwupd.service
 ```
 
-**NOTE:** If not using udisks then fwupd will be unable to mount and unmount the ESP as required. In this case the ESP should be mounted at startup, before fwupd is loaded and then remain mounted.
+**NOTE:** udisks is mandatory with fwupd - EspLocation no longer works - https://github.com/fwupd/fwupd/issues/8945#issuecomment-2993821262 - ~~If not using udisks then fwupd will be unable to mount and unmount the ESP as required. In this case the ESP should be mounted at startup, before fwupd is loaded and then remain mounted.~~
