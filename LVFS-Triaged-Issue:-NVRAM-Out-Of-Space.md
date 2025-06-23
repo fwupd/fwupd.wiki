@@ -10,6 +10,7 @@ The NVRAM store is out of space, and the dbx variable cannot be written as it do
 ## Solution:
 * Reset your system firmware to _system defaults_ and then try again
 * Update your system BIOS to a newer version, or contact the OEM for further help.
+* Versions of fwupd >= 2.0.12 check for this condition and do not allow the update to continue if the space is too low
 
 ## Workarounds
 
