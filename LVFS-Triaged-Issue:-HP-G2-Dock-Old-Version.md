@@ -1,8 +1,8 @@
 ### Tags
 ```
-"Plugin": "ccgx"
-"Guid": "564aa9d6-f5be-54b4-94b5-36f2ec8822d5"
-"FwupdVersion": "<2.0.8"
+"Plugin": "ccgx*"
+"Guid": "564aa9d6-f5be-54b4-94b5-36f2ec8822d5|9434f89a-3351-536d-a281-f70203326833"
+"UpdateError": "failed to read row data*"
 
 ```
 ## Summary:
