@@ -6,8 +6,8 @@ AMT manufacturing mode : Unlocked
 
 HSI-2
 
-Intel BootGuard ACM protected  : Invalid
-Intel BootGuard OTP fuse       : Invalid
-Intel BootGuard Verified boot  : Invalid
+Intel BootGuard ACM protected  : Invalid .
+Intel BootGuard OTP fuse       : Invalid .
+Intel BootGuard Verified boot  : Invalid .
 
 How to adjust the BIOS to pass HSI-1 and HSI-2 all items ??
