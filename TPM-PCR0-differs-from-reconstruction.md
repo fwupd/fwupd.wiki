@@ -1,10 +1,13 @@
 # Summary
-Starting with fwupd 1.3.8, the daemon will attempt to reconstruct the TPM PCR0 value using the firmware's TPM event log.  If the calculation leads to a different value than stored in the PCR it means one of four things:
+Starting with fwupd 1.3.8, the daemon will attempt to reconstruct the TPM PCR0 value using the firmware's TPM event log.  If the calculation leads to a different value than stored in the PCR it means one of five things:
 
 1. An error in the firmware TPM event log.
 2. An error in the fwupd reconstruction of the TPM PCR0
 3. A hardware failure
 4. Presence of malware on the system
+5. TPM PCR are not measured by the boot loader
+    - Measured boot: GRUB, systemd-boot, UKI that uses systemd-stub as UEFI stub
+    - Not measured: Limine, reFind 
 
 ## Known bugs
 Several known bugs [#1](https://github.com/fwupd/fwupd/pull/2183), [#2](https://github.com/fwupd/fwupd/pull/2394) were found with the TPM reconstruction.
