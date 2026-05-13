@@ -1,9 +1,8 @@
 ### Tags
 ```
 "Plugin": "uefi_kek"
+"HostBiosVersion": "Hyper-V UEFI Release v4.1"
 "UpdateError": "failed to write-firmware*"
-"Guid": "814e950f-1449-566a-a190-42c9d3a3a2df"
-"AppStreamId": "com.microsoft.kek.microsoft.2f4224e0.firmware"
 
 ```
 ## Summary:
