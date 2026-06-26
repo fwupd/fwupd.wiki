@@ -19,3 +19,5 @@ fwupdmgr get-devices --show-all-devices
 * Operating system and version:
 * Have you tried rebooting?
 * Is this a regression?
+
+Additionally, a daemon verbose log may be requested, which can be captured using `sudo /usr/libexec/fwupd/fwupd -vv &> log.txt` and then after a few seconds the daemon can be stopped with `ctrl+c" and the log can be **attached** to the issue.
