@@ -21,7 +21,7 @@ If resetting the system firmware does not work, and there are no firmware update
 
 * Submit a pull request ([a good example](https://github.com/fwupd/fwupd/pull/8885)) to tell fwupd to ignore machines of this type. Use `sudo fwupdtool hwids` to find the CHIDs to use.
 * Add `DisabledPlugins=uefi_dbx` to the `[fwupd]` section in `/etc/fwupd/fwupd.conf`.
-* Turn off UEFI Secure Boot in your BIOS and try again.
+* Disable UEFI Secure Boot in your BIOS and try again.
 
 ## Individual user reports for specific systems
 
@@ -35,6 +35,6 @@ Resetting the BIOS did not work for me. Unplugging the computer and pulling the 
 
 One of the following things worked:
 
-* resetting BIOS settings to default; _e.g._ <kbd>F11</kbd> on the main BIOS setup screen
+* resetting BIOS settings to default (<kbd>F9</kbd> on the main BIOS setup screen)
 * resetting all Secure Boot keys to default and Secure Boot policy to "Factory Policy" as described [here](https://pubs.lenovo.com/uefi_iot/secure_boot_config)
 * (re)enabling Secure Boot
