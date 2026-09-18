@@ -62,7 +62,7 @@ $ sudo journalctl -b -u systemd-pcrosseparator.service -o short-monotonic --no-p
 
 ## Workaround (with an explicit caveat)
 
-If you want your live system to stop diverging from firmware-log-only reconstruction, you can disable the measurement **at the initrd level** using the kernel command line parameter `rd.systemd.mask=`, which — unlike `systemd.mask=`, is parsed directly by the *initrd's* systemd instance at startup, before units run, and works regardless of host-side masks:
+If you want your live system to stop diverging from firmware-log-only reconstruction, you can disable the measurement **at the initrd level** using the kernel command line parameter `rd.systemd.mask=`, which unlike `systemd.mask=`, is parsed directly by the *initrd's* systemd instance at startup, before units run, and works regardless of host-side masks:
 
 ```
 # Add to /etc/kernel/cmdline (mkinitcpio/ukify) or your bootloader's cmdline config:
