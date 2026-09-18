@@ -10,11 +10,11 @@ while every other HSI check (Secure Boot, BootGuard, IOMMU, SPI locks, TPM prese
 
 ## Root cause
 
-Starting with **systemd 261**, a new unit called `systemd-pcrosseparator.service` extends a fixed "os-separator" digest into a set of PCRs — **0, 1, 2, 3, 4, 5, 6, 7, 9, 12, 13, 14**, very early in boot (within the first ~1.2 seconds). This is intentional, upstream, documented behavior: see [[systemd's PCR measurement documentation](https://github.com/uapi-group/specifications/blob/main/specs/linux_tpm_pcr_registry.md)](https://github.com/uapi-group/specifications/blob/main/specs/linux_tpm_pcr_registry.md) and [`[systemd-pcrextend(8)](https://www.freedesktop.org/software/systemd/man/latest/systemd-pcrextend.html)`] https://www.freedesktop.org/software/systemd/man/latest/systemd-pcrextend.html).
+Starting with **systemd 261**, a new unit called `systemd-pcrosseparator.service` extends a fixed "os-separator" digest into a set of PCRs: **0, 1, 2, 3, 4, 5, 6, 7, 9, 12, 13, 14**, very early in boot (within the first ~1.2 seconds). This is intentional, upstream, documented behavior: see [[systemd's PCR measurement documentation](https://github.com/uapi-group/specifications/blob/main/specs/linux_tpm_pcr_registry.md)](https://github.com/uapi-group/specifications/blob/main/specs/linux_tpm_pcr_registry.md) and [`[systemd-pcrextend(8)](https://www.freedesktop.org/software/systemd/man/latest/systemd-pcrextend.html)`] https://www.freedesktop.org/software/systemd/man/latest/systemd-pcrextend.html).
 
 The intent is to create a clean, deliberate boundary in the PCR chain between "measurements made by firmware" and "measurements made by the OS," partly as a countermeasure for firmware that doesn't correctly measure the TCG-mandated `EV_SEPARATOR` event itself.
 
-**The problem for reconstruction tools:** fwupd (and `tpm2_eventlog`, and presumably any EDR/attestation tool doing the same thing) reconstructs the "expected" PCR0 value by replaying only the **firmware-authored TCG event log**, read from `/sys/kernel/security/tpm0/binary_bios_measurements`. The os-separator extension is a **userspace** measurement — it is never written to that firmware log at all. It's recorded separately, by systemd itself, in:
+**The problem for reconstruction tools:** fwupd (and `tpm2_eventlog`, and presumably any EDR/attestation tool doing the same thing) reconstructs the "expected" PCR0 value by replaying only the **firmware-authored TCG event log**, read from `/sys/kernel/security/tpm0/binary_bios_measurements`. The os-separator extension is a **userspace** measurement, it is never written to that firmware log at all. It's recorded separately, by systemd itself, in:
 
 ```
 /run/log/systemd/tpm2-measure.log
